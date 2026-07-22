@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Integration Status — MAITRI Phase I</title>
+<meta name="description" content="Live Phase I integration status across JNPA, Kandla, Jebel Ali and Khalifa, plus message exchange status for all 10 message types.">
+<link rel="stylesheet" href="style.css">
+<style>
+  .port-card{ background:var(--white); border:1px solid var(--paper-line); border-radius:6px; padding:26px; }
+  .port-card h4{ font-family:var(--font-display); font-size:1.05rem; font-weight:600; margin-bottom:4px; }
+  .port-card .route{ font-family:var(--font-mono); font-size:0.72rem; color:var(--copper); text-transform:uppercase; letter-spacing:0.06em; margin-bottom:16px; }
+  .mini-row{ display:flex; justify-content:space-between; gap:12px; align-items:flex-start; padding:10px 0; border-bottom:1px solid var(--paper-line); }
+  .mini-row:last-child{ border-bottom:none; }
+  .mini-entity{ font-family:var(--font-mono); font-size:0.82rem; font-weight:600; flex-shrink:0; min-width:110px; }
+  .mini-note{ font-size:0.8rem; color:var(--ink-70); text-align:right; }
+</style>
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">
+      <img src="assets/M-logo.png" class="brand-mark" alt="MAITRI mark">
+      <span class="brand-word">MAITRI</span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="the-problem.html">The Problem</a>
+      <a href="the-solution.html">The Solution</a>
+      <a href="about-maitri.html">About MAITRI</a>
+      <a href="value-utility.html">Value &amp; Utility</a>
+      <a href="integration-status.html">Integration Status</a>
+    </div>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="wrap">
+    <div class="eyebrow">05 · Integration Status</div>
+    <h1>What's actually live in production, port by port</h1>
+    <p class="lede">Phase I status across all four India–UAE port pairs, and the message exchange status
+      for every message type integrated so far.</p>
+  </div>
+</header>
+
+<!-- ============ PORT PAIR STATUS ============ -->
+<section class="section-light">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="section-label">Phase I · Integration status</div>
+      <h2 class="section-title">Four port pairs, each with its own entity-level status</h2>
+    </div>
+
+    <div class="grid-2 reveal-stagger">
+      <div class="port-card">
+        <h4>JNPA ↔ Jebel Ali</h4>
+        <div class="route">and vice versa</div>
+        <div class="mini-row"><span class="mini-entity">TOS (CCS DP World)</span><span class="status-tag ok">Integrated &amp; Operationalized</span></div>
+        <div class="mini-row"><span class="mini-entity">DP World</span><span class="status-tag ok">Integrated &amp; Operationalized</span></div>
+        <div class="mini-row"><span class="mini-entity">Dubai Customs</span><span class="status-tag ok">Integrated &amp; Operationalized</span></div>
+        <div class="mini-row"><span class="mini-entity">MSW-Sagar Setu</span><span class="status-tag ok">Integrated &amp; Operationalized</span></div>
+        <div class="mini-row"><span class="mini-entity">ICEGATE</span><span class="status-tag ok">Integrated &amp; Operationalized</span></div>
+      </div>
+
+      <div class="port-card">
+        <h4>JNPA ↔ Abu Dhabi Ports (Khalifa)</h4>
+        <div class="route">and vice versa</div>
+        <div class="mini-row"><span class="mini-entity">TOS (NSFT)</span><span class="mini-note">One-way (NSFT → MAITRI) live. No reverse call from Abu Dhabi; forwarded to MSW-Sagar Setu.</span></div>
+        <div class="mini-row"><span class="mini-entity">AD Customs</span><span class="status-tag ok">Integrated &amp; Operationalized</span></div>
+        <div class="mini-row"><span class="mini-entity">MSW-Sagar Setu</span><span class="status-tag ok">Integrated &amp; Operationalized</span></div>
+        <div class="mini-row"><span class="mini-entity">AD Ports</span><span class="status-tag ok">Integrated &amp; Operationalized</span></div>
+        <div class="mini-row"><span class="mini-entity">ICEGATE</span><span class="status-tag ok">Integrated &amp; Operationalized</span></div>
+        <div class="mini-row"><span class="mini-entity">TOS (BMCT)</span><span class="mini-note">One-way (BMCT → MAITRI) live. No reverse call from Abu Dhabi; forwarded to MSW-Sagar Setu.</span></div>
+      </div>
+
+      <div class="port-card">
+        <h4>Kandla (DPA) ↔ Jebel Ali</h4>
+        <div class="route">and vice versa</div>
+        <div class="mini-row"><span class="mini-entity">TOS (KICT)</span><span class="mini-note">One-way live. No API from KICT for MAITRI → KICT; forwarded to MSW-Sagar Setu.</span></div>
+        <div class="mini-row"><span class="mini-entity">DP World</span><span class="mini-note">UAT in progress (KICT → MAITRI). No API for MAITRI → KICT yet.</span></div>
+        <div class="mini-row"><span class="mini-entity">Dubai Customs</span><span class="status-tag ok">Integrated &amp; Operationalized</span></div>
+        <div class="mini-row"><span class="mini-entity">MSW-Sagar Setu</span><span class="mini-note">No integration yet between MSW-Sagar Setu and Kandla.</span></div>
+        <div class="mini-row"><span class="mini-entity">ICEGATE</span><span class="status-tag ok">Integrated &amp; Operationalized</span></div>
+      </div>
+
+      <div class="port-card">
+        <h4>Kandla (DPA) ↔ Abu Dhabi Ports (Khalifa)</h4>
+        <div class="route">and vice versa</div>
+        <div class="mini-row"><span class="mini-entity">TOS (KICT)</span><span class="mini-note">One-way live. No API from KICT for MAITRI → KICT; forwarded to MSW-Sagar Setu.</span></div>
+        <div class="mini-row"><span class="mini-entity">AD Ports</span><span class="mini-note">One-way live, same forwarding note as above.</span></div>
+        <div class="mini-row"><span class="mini-entity">AD Customs</span><span class="mini-note">Integrated &amp; operationalized — but no messages received yet.</span></div>
+        <div class="mini-row"><span class="mini-entity">MSW-Sagar Setu</span><span class="mini-note">No integration yet between MSW-Sagar Setu and Kandla.</span></div>
+        <div class="mini-row"><span class="mini-entity">ICEGATE</span><span class="status-tag ok">Integrated &amp; Operationalized</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MESSAGE EXCHANGE STATUS ============ -->
+<section class="section-dark">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="section-label">Message exchange status</div>
+      <h2 class="section-title">All 10 marine &amp; customs message types</h2>
+    </div>
+    <div class="reveal status-scroll">
+      <table class="status-table" style="background:var(--ink-soft); border-radius:6px; overflow:hidden;">
+        <thead>
+          <tr style="border-bottom-color:var(--steel-light);">
+            <th style="color:rgba(255,255,255,0.5);">Code</th>
+            <th style="color:rgba(255,255,255,0.5);">Message</th>
+            <th style="color:rgba(255,255,255,0.5);">Remarks</th>
+          </tr>
+        </thead>
+        <tbody style="color:rgba(255,255,255,0.85);">
+          <tr style="border-bottom-color:var(--ink-line);"><td><span class="code-chip">CALINF</span></td><td>Vessel Call Information Message</td><td><span class="status-tag ok">Integration Completed</span></td></tr>
+          <tr style="border-bottom-color:var(--ink-line);"><td><span class="code-chip">BAPLIE</span></td><td>Detailed bayplan — container positions on vessel</td><td><span class="status-tag ok">Integration Completed</span></td></tr>
+          <tr style="border-bottom-color:var(--ink-line);"><td><span class="code-chip">COARRI</span></td><td>Confirms container arrival / departure at terminals</td><td><span class="status-tag ok">Integration Completed</span></td></tr>
+          <tr style="border-bottom-color:var(--ink-line);"><td><span class="code-chip">CODECO</span></td><td>Reports container gate-in and gate-out events</td><td><span class="status-tag ok">Integration Completed</span></td></tr>
+          <tr style="border-bottom-color:var(--ink-line);"><td><span class="code-chip">VESPRO</span></td><td>Vessel specifications (size, layout) for planning</td><td><span class="status-tag ok">Integration Completed</span></td></tr>
+          <tr style="border-bottom-color:var(--ink-line);"><td><span class="code-chip">VESDEP</span></td><td>Vessel departure details — time &amp; port</td><td><span class="status-tag ok">Integration Completed</span></td></tr>
+          <tr style="border-bottom-color:var(--ink-line);"><td><span class="code-chip">ETAETD</span></td><td>Estimated vessel arrival &amp; departure times</td><td><span class="status-tag ok">Integration Completed</span></td></tr>
+          <tr style="border-bottom-color:var(--ink-line);"><td><span class="code-chip">STOPLN</span></td><td>Stowage plan &amp; container movement instructions</td><td><span class="status-tag ok">Captured via CALINF</span></td></tr>
+          <tr><td><span class="code-chip">SDM / SAM</span></td><td>Cargo loaded on vessel (EGM / IGM) — verifies export declarations</td><td><span class="status-tag ok">Integration Completed</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section-light">
+  <div class="wrap page-flow">
+    <a href="value-utility.html" class="flow-link">
+      <span class="fl-label">← Previous</span>
+      <span class="fl-title">Value &amp; Utility</span>
+    </a>
+    <a href="index.html" class="flow-link next">
+      <span class="fl-label">Back to</span>
+      <span class="fl-title">Home →</span>
+    </a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo-pill"><img src="assets/rites_logo.png" alt="RITES Limited logo"></div>
+        <img src="assets/M-logo.png" style="width:38px;height:38px;" alt="MAITRI mark">
+        <div>
+          <div style="font-family:var(--font-display); color:var(--white); font-size:1.1rem; font-weight:600;">MAITRI</div>
+          <div style="font-size:0.8rem;">Virtual Trade Corridor · India–UAE</div>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Platform</h4>
+          <a href="the-problem.html">The Problem</a>
+          <a href="the-solution.html">The Solution</a>
+          <a href="about-maitri.html">About MAITRI</a>
+        </div>
+        <div>
+          <h4>Details</h4>
+          <a href="value-utility.html">Value &amp; Utility</a>
+          <a href="integration-status.html">Integration Status</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 RITES Limited — A Government of India Enterprise. Informational site built under internship.</div>
+      <div>Virtual Trade Corridor · India–UAE · IMEEC</div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

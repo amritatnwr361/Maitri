@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Solution — MAITRI</title>
+<meta name="description" content="Point-to-point integration doesn't scale past a few countries. See why MAITRI's single-corridor model beats a mesh of one-to-one connections.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">
+      <img src="assets/M-logo.png" class="brand-mark" alt="MAITRI mark">
+      <span class="brand-word">MAITRI</span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="the-problem.html">The Problem</a>
+      <a href="the-solution.html">The Solution</a>
+      <a href="about-maitri.html">About MAITRI</a>
+      <a href="value-utility.html">Value &amp; Utility</a>
+      <a href="integration-status.html">Integration Status</a>
+    </div>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="wrap">
+    <div class="eyebrow">02 · The Solution</div>
+    <h1>Stop connecting every system to every other system</h1>
+    <p class="lede">There were two ways to solve the information-flow problem. One multiplies effort with every
+      new country. The other doesn't.</p>
+  </div>
+</header>
+
+<!-- ============ OPTION 1: MESH ============ -->
+<section class="section-light">
+  <div class="wrap grid-2-uneven">
+    <div class="reveal" style="order:2;">
+      <svg viewBox="0 0 500 480" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#C97A46" stroke-width="1" opacity="0.4">
+          <line x1="430" y1="250" x2="340" y2="94"/>
+          <line x1="430" y1="250" x2="160" y2="94"/>
+          <line x1="430" y1="250" x2="70" y2="250"/>
+          <line x1="430" y1="250" x2="160" y2="406"/>
+          <line x1="430" y1="250" x2="340" y2="406"/>
+          <line x1="340" y1="94" x2="160" y2="94"/>
+          <line x1="340" y1="94" x2="70" y2="250"/>
+          <line x1="340" y1="94" x2="160" y2="406"/>
+          <line x1="340" y1="94" x2="340" y2="406"/>
+          <line x1="160" y1="94" x2="70" y2="250"/>
+          <line x1="160" y1="94" x2="160" y2="406"/>
+          <line x1="160" y1="94" x2="340" y2="406"/>
+          <line x1="70" y1="250" x2="160" y2="406"/>
+          <line x1="70" y1="250" x2="340" y2="406"/>
+          <line x1="160" y1="406" x2="340" y2="406"/>
+        </g>
+        <g font-family="IBM Plex Sans" font-size="11" fill="#1B1F27">
+          <circle cx="430" cy="250" r="30" fill="#F2EFE6" stroke="#1B1F27"/>
+          <text x="430" y="248" text-anchor="middle">Country 1</text><text x="430" y="261" text-anchor="middle" font-size="9" fill="#8a6a2d">Ports · Customs</text>
+          <circle cx="340" cy="94" r="30" fill="#F2EFE6" stroke="#1B1F27"/>
+          <text x="340" y="92" text-anchor="middle">Country 2</text><text x="340" y="105" text-anchor="middle" font-size="9" fill="#8a6a2d">Ports · Customs</text>
+          <circle cx="160" cy="94" r="30" fill="#F2EFE6" stroke="#1B1F27"/>
+          <text x="160" y="92" text-anchor="middle">Country 3</text><text x="160" y="105" text-anchor="middle" font-size="9" fill="#8a6a2d">Ports · Customs</text>
+          <circle cx="70" cy="250" r="30" fill="#F2EFE6" stroke="#1B1F27"/>
+          <text x="70" y="248" text-anchor="middle">Country 4</text><text x="70" y="261" text-anchor="middle" font-size="9" fill="#8a6a2d">Ports · Customs</text>
+          <circle cx="160" cy="406" r="30" fill="#F2EFE6" stroke="#1B1F27"/>
+          <text x="160" y="404" text-anchor="middle">Country 5</text><text x="160" y="417" text-anchor="middle" font-size="9" fill="#8a6a2d">Ports · Customs</text>
+          <circle cx="340" cy="406" r="30" fill="#F2EFE6" stroke="#1B1F27"/>
+          <text x="340" y="404" text-anchor="middle">Country 6</text><text x="340" y="417" text-anchor="middle" font-size="9" fill="#8a6a2d">Ports · Customs</text>
+        </g>
+        <text x="250" y="460" text-anchor="middle" font-family="IBM Plex Sans" font-size="12" font-style="italic" fill="#1B1F27">15 separate links to connect just 6 countries</text>
+      </svg>
+    </div>
+    <div class="reveal">
+      <div class="section-label">Option 1</div>
+      <h2 class="section-title">Point-to-point integration</h2>
+      <p class="section-intro" style="margin-top:20px;">
+        Each country's Ports Portal and Customs Portal integrates directly with every other country's
+        systems in the chain. It works for two countries. Add a third, and you're building three times
+        the connections. Add a sixth, and there are fifteen separate links to maintain — each with its own
+        format quirks, its own uptime, its own point of failure.
+      </p>
+      <p class="section-intro"><strong>Need for each system to integrate with all systems in the chain.</strong></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OPTION 2: HUB ============ -->
+<section class="section-dark">
+  <div class="wrap grid-2-uneven">
+    <div class="reveal">
+      <div class="section-label">Option 2 — the one MAITRI takes</div>
+      <h2 class="section-title">MAITRI as the Virtual Trade Corridor</h2>
+      <p class="section-intro" style="margin-top:20px;">
+        Every country's Ports and Customs systems integrate with MAITRI once. MAITRI becomes the single
+        backend bus that all of them plug into — a single platform integrating multiple systems across
+        all geographies, instead of a tangle of direct links between every pair.
+      </p>
+      <p class="section-intro"><strong>Adding a new country means one new connection — not five.</strong></p>
+    </div>
+    <div class="reveal">
+      <svg viewBox="0 0 500 480" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#8FB3D9" stroke-width="1.4" opacity="0.6">
+          <line x1="250" y1="250" x2="430" y2="250"/>
+          <line x1="250" y1="250" x2="340" y2="94"/>
+          <line x1="250" y1="250" x2="160" y2="94"/>
+          <line x1="250" y1="250" x2="70" y2="250"/>
+          <line x1="250" y1="250" x2="160" y2="406"/>
+          <line x1="250" y1="250" x2="340" y2="406"/>
+        </g>
+        <circle cx="250" cy="250" r="44" fill="#1B1F27" stroke="#8FB3D9" stroke-width="2"/>
+        <circle cx="250" cy="250" r="32" fill="none" stroke="#4C7EA8" stroke-width="1" stroke-dasharray="3 4"/>
+        <text x="250" y="246" text-anchor="middle" font-family="Fraunces" font-weight="600" font-size="16" fill="#F2EFE6">MAITRI</text>
+        <text x="250" y="262" text-anchor="middle" font-family="IBM Plex Mono" font-size="8" fill="#8FB3D9">VIRTUAL TRADE CORRIDOR</text>
+
+        <g font-family="IBM Plex Sans" font-size="11" fill="#F2EFE6">
+          <circle cx="430" cy="250" r="28" fill="#262B35" stroke="#363D4A"/>
+          <text x="430" y="253" text-anchor="middle">Country 1</text>
+          <circle cx="340" cy="94" r="28" fill="#262B35" stroke="#363D4A"/>
+          <text x="340" y="97" text-anchor="middle">Country 2</text>
+          <circle cx="160" cy="94" r="28" fill="#262B35" stroke="#363D4A"/>
+          <text x="160" y="97" text-anchor="middle">Country 3</text>
+          <circle cx="70" cy="250" r="28" fill="#262B35" stroke="#363D4A"/>
+          <text x="70" y="253" text-anchor="middle">Country 4</text>
+          <circle cx="160" cy="406" r="28" fill="#262B35" stroke="#363D4A"/>
+          <text x="160" y="409" text-anchor="middle">Country 5</text>
+          <circle cx="340" cy="406" r="28" fill="#262B35" stroke="#363D4A"/>
+          <text x="340" y="409" text-anchor="middle">Country 6</text>
+        </g>
+        <text x="250" y="460" text-anchor="middle" font-family="IBM Plex Sans" font-size="12" font-style="italic" fill="rgba(255,255,255,0.65)">6 connections. Same 6 countries.</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BEYOND IMEEC ============ -->
+<section class="section-light">
+  <div class="wrap">
+    <div class="grid-2 reveal">
+      <div>
+        <div class="section-label">Looking ahead</div>
+        <h2 class="section-title">Possibility beyond IMEEC</h2>
+        <p class="section-intro" style="margin-top:16px;">
+          The corridor model isn't limited to India and the UAE. Because every participant only needs one
+          connection into MAITRI, the same hub can extend to additional Ports and Customs authorities
+          across the wider IMEEC geography — without redesigning the integration for every new member.
+        </p>
+      </div>
+      <div class="card">
+        <div class="stamp">7+</div>
+        <h3>A corridor designed to grow</h3>
+        <p>Each new country added to the corridor is one integration into MAITRI — not a new round of point-to-point builds with everyone already on the network.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="wrap page-flow" style="border-top:none;">
+    <a href="the-problem.html" class="flow-link">
+      <span class="fl-label">← Previous</span>
+      <span class="fl-title">The Problem</span>
+    </a>
+    <a href="about-maitri.html" class="flow-link next">
+      <span class="fl-label">Next section</span>
+      <span class="fl-title">About MAITRI →</span>
+    </a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo-pill"><img src="assets/rites_logo.png" alt="RITES Limited logo"></div>
+        <img src="assets/M-logo.png" style="width:38px;height:38px;" alt="MAITRI mark">
+        <div>
+          <div style="font-family:var(--font-display); color:var(--white); font-size:1.1rem; font-weight:600;">MAITRI</div>
+          <div style="font-size:0.8rem;">Virtual Trade Corridor · India–UAE</div>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Platform</h4>
+          <a href="the-problem.html">The Problem</a>
+          <a href="the-solution.html">The Solution</a>
+          <a href="about-maitri.html">About MAITRI</a>
+        </div>
+        <div>
+          <h4>Details</h4>
+          <a href="value-utility.html">Value &amp; Utility</a>
+          <a href="integration-status.html">Integration Status</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 RITES Limited — A Government of India Enterprise. Informational site built under internship.</div>
+      <div>Virtual Trade Corridor · India–UAE · IMEEC</div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

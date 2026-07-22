@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Problem — MAITRI</title>
+<meta name="description" content="Why sea shipment data today travels through a manual, duplicated web of ports, customs, CHAs and shipping lines on both ends of a voyage.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">
+      <img src="assets/M-logo.png" class="brand-mark" alt="MAITRI mark">
+      <span class="brand-word">MAITRI</span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="the-problem.html">The Problem</a>
+      <a href="the-solution.html">The Solution</a>
+      <a href="about-maitri.html">About MAITRI</a>
+      <a href="value-utility.html">Value &amp; Utility</a>
+      <a href="integration-status.html">Integration Status</a>
+    </div>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="wrap">
+    <div class="eyebrow">01 · The Problem</div>
+    <h1>Every sea shipment files the same information, twice — on both ends of the voyage</h1>
+    <p class="lede">Before MAITRI, information for a single consignment moves through a near-identical, manual
+      chain at the origin port and again at the destination port — with no automated link between the two.</p>
+  </div>
+</header>
+
+<!-- ============ EXISTING SCENARIO DIAGRAM ============ -->
+<section class="section-light">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="section-label">Existing scenario · sea shipments</div>
+      <h2 class="section-title">A complex web of filing, repeated at origin and destination</h2>
+      <p class="section-intro">The same categories of stakeholder — Port, Customs, CHA, Shipping Lines, MTO — sit on
+        both sides of a voyage. Vessel and consignment information is filed manually into each one, separately.</p>
+    </div>
+
+    <div class="reveal" style="background:var(--white); border:1px solid var(--paper-line); border-radius:6px; padding:32px; overflow-x:auto;">
+      <svg viewBox="0 0 1000 460" xmlns="http://www.w3.org/2000/svg" style="min-width:760px;">
+        <!-- Origin column -->
+        <text x="150" y="30" text-anchor="middle" font-family="IBM Plex Mono" font-size="12" fill="#C97A46" font-weight="600">ORIGIN</text>
+        <circle cx="150" cy="65" r="26" fill="none" stroke="#1B1F27" stroke-width="1.5"/>
+        <text x="150" y="69" text-anchor="middle" font-family="IBM Plex Sans" font-size="11" fill="#1B1F27">Exporter</text>
+
+        <rect x="90" y="120" width="120" height="42" rx="3" fill="#F2EFE6" stroke="#D8D2C0"/>
+        <text x="150" y="146" text-anchor="middle" font-family="IBM Plex Sans" font-size="12" fill="#1B1F27">CHA</text>
+
+        <rect x="90" y="185" width="120" height="42" rx="3" fill="#F2EFE6" stroke="#D8D2C0"/>
+        <text x="150" y="207" text-anchor="middle" font-family="IBM Plex Sans" font-size="11" fill="#1B1F27">Shipping Lines</text>
+        <text x="150" y="220" text-anchor="middle" font-family="IBM Plex Sans" font-size="11" fill="#1B1F27">/ MTO</text>
+
+        <rect x="90" y="250" width="120" height="42" rx="3" fill="#1B1F27"/>
+        <text x="150" y="276" text-anchor="middle" font-family="IBM Plex Sans" font-size="12" fill="#F2EFE6">Port</text>
+
+        <rect x="90" y="315" width="120" height="42" rx="3" fill="#1B1F27"/>
+        <text x="150" y="341" text-anchor="middle" font-family="IBM Plex Sans" font-size="12" fill="#F2EFE6">Customs</text>
+
+        <!-- Destination column -->
+        <text x="850" y="30" text-anchor="middle" font-family="IBM Plex Mono" font-size="12" fill="#4C7EA8" font-weight="600">DESTINATION</text>
+        <circle cx="850" cy="65" r="26" fill="none" stroke="#1B1F27" stroke-width="1.5"/>
+        <text x="850" y="69" text-anchor="middle" font-family="IBM Plex Sans" font-size="11" fill="#1B1F27">Importer</text>
+
+        <rect x="790" y="120" width="120" height="42" rx="3" fill="#F2EFE6" stroke="#D8D2C0"/>
+        <text x="850" y="146" text-anchor="middle" font-family="IBM Plex Sans" font-size="12" fill="#1B1F27">CHA</text>
+
+        <rect x="790" y="185" width="120" height="42" rx="3" fill="#F2EFE6" stroke="#D8D2C0"/>
+        <text x="850" y="207" text-anchor="middle" font-family="IBM Plex Sans" font-size="11" fill="#1B1F27">Shipping Lines</text>
+        <text x="850" y="220" text-anchor="middle" font-family="IBM Plex Sans" font-size="11" fill="#1B1F27">/ MTO</text>
+
+        <rect x="790" y="250" width="120" height="42" rx="3" fill="#1B1F27"/>
+        <text x="850" y="276" text-anchor="middle" font-family="IBM Plex Sans" font-size="12" fill="#F2EFE6">Port</text>
+
+        <rect x="790" y="315" width="120" height="42" rx="3" fill="#1B1F27"/>
+        <text x="850" y="341" text-anchor="middle" font-family="IBM Plex Sans" font-size="12" fill="#F2EFE6">Customs</text>
+
+        <!-- Crossing "complex web" lines -->
+        <g stroke="#4C7EA8" stroke-width="1" fill="none" opacity="0.55">
+          <path d="M210 141 C 450 100, 550 180, 790 141"/>
+          <path d="M210 206 C 450 260, 550 150, 790 206"/>
+          <path d="M210 271 C 450 320, 550 220, 790 271"/>
+          <path d="M210 336 C 450 380, 550 290, 790 336"/>
+          <path d="M210 141 C 400 300, 600 300, 790 336"/>
+          <path d="M210 336 C 400 180, 600 180, 790 141"/>
+        </g>
+
+        <!-- document labels -->
+        <text x="500" y="120" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#8a6a2d">Vessel information</text>
+        <text x="500" y="405" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#8a6a2d">Consignment information</text>
+
+        <g font-family="IBM Plex Mono" font-size="9.5" fill="#4C7EA8">
+          <text x="400" y="360">IGM</text>
+          <text x="460" y="378">EGM</text>
+          <text x="540" y="378">Shipping Bill</text>
+          <text x="600" y="360">Bill of Entry</text>
+        </g>
+
+        <text x="500" y="440" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-style="italic" fill="#1B1F27" font-weight="600">
+          Complex web of filing information &amp; documents across multiple systems
+        </text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CHALLENGES ============ -->
+<section class="section-dark">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="section-label">Challenges in the existing trade process</div>
+      <h2 class="section-title">Six frictions baked into how information moves today</h2>
+    </div>
+
+    <div class="grid-3 reveal-stagger">
+      <div class="card" style="background:var(--ink-soft); border-color:var(--ink-line);">
+        <div class="stamp">EMAIL</div>
+        <h3 style="color:var(--white);">E-mail based communication</h3>
+        <p style="color:rgba(255,255,255,0.62);">Much of the coordination between stakeholders still happens over email threads instead of structured, system-to-system data.</p>
+      </div>
+      <div class="card" style="background:var(--ink-soft); border-color:var(--ink-line);">
+        <div class="stamp">AUTO</div>
+        <h3 style="color:var(--white);">No automated information flow</h3>
+        <p style="color:rgba(255,255,255,0.62);">There's no automated pipe carrying vessel and consignment data between systems — every handoff needs a person.</p>
+      </div>
+      <div class="card" style="background:var(--ink-soft); border-color:var(--ink-line);">
+        <div class="stamp">2X</div>
+        <h3 style="color:var(--white);">Duplicate data entry</h3>
+        <p style="color:rgba(255,255,255,0.62);">The same shipment details get typed into multiple systems by multiple parties — duplication of work at every stage.</p>
+      </div>
+      <div class="card" style="background:var(--ink-soft); border-color:var(--ink-line);">
+        <div class="stamp">SHARE</div>
+        <h3 style="color:var(--white);">No common exchange platform</h3>
+        <p style="color:rgba(255,255,255,0.62);">There's no shared information-sharing layer that every stakeholder in the chain can plug into.</p>
+      </div>
+      <div class="card" style="background:var(--ink-soft); border-color:var(--ink-line);">
+        <div class="stamp">1:1</div>
+        <h3 style="color:var(--white);">One-to-one integration</h3>
+        <p style="color:rgba(255,255,255,0.62);">Systems that do talk to each other were built as one-off, point-to-point links — expensive to build, harder to scale.</p>
+      </div>
+      <div class="card" style="background:var(--ink-soft); border-color:var(--ink-line);">
+        <div class="stamp">RPT</div>
+        <h3 style="color:var(--white);">Repeated filing in transit</h3>
+        <p style="color:rgba(255,255,255,0.62);">Information gets re-filed again at transshipment ports and once more at the final destination port.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-light">
+  <div class="wrap page-flow">
+    <a href="index.html" class="flow-link">
+      <span class="fl-label">← Back</span>
+      <span class="fl-title">Home</span>
+    </a>
+    <a href="the-solution.html" class="flow-link next">
+      <span class="fl-label">Next section</span>
+      <span class="fl-title">The Solution →</span>
+    </a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo-pill"><img src="assets/rites-logo.png" alt="RITES Limited logo"></div>
+        <img src="assets/M-logo.png" style="width:38px;height:38px;" alt="MAITRI mark">
+        <div>
+          <div style="font-family:var(--font-display); color:var(--white); font-size:1.1rem; font-weight:600;">MAITRI</div>
+          <div style="font-size:0.8rem;">Virtual Trade Corridor · India–UAE</div>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Platform</h4>
+          <a href="the-problem.html">The Problem</a>
+          <a href="the-solution.html">The Solution</a>
+          <a href="about-maitri.html">About MAITRI</a>
+        </div>
+        <div>
+          <h4>Details</h4>
+          <a href="value-utility.html">Value &amp; Utility</a>
+          <a href="integration-status.html">Integration Status</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 RITES Limited — A Government of India Enterprise. Informational site built under internship.</div>
+      <div>Virtual Trade Corridor · India–UAE · IMEEC</div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
